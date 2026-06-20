@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopSmart</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="modal" class="modal">
+
+<div class="modal-content">
+
+<span id="closeModal">&times;</span>
+
+<img id="modalImage" src="" alt="Product">
+
+<h2 id="modalName"></h2>
+
+<p id="modalPrice"></p>
+
+<p id="modalRating"></p>
+
+<p id="modalCategory"></p>
+
+</div>
+
+</div>
+<nav class="navbar">
+    <h1>ShopSmart</h1>
+</nav>
+
+<section class="hero">
+    <h2>Product Listing Page</h2>
+    <p>Filter, Search and Sort Products Easily</p>
+</section>
+
+<section class="controls">
+
+    <input
+    type="text"
+    id="searchInput"
+    placeholder="Search Products...">
+
+    <select id="categoryFilter">
+        <option value="All">All Categories</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Accessories">Accessories</option>
+        <option value="Gaming">Gaming</option>
+    </select>
+
+    <select id="sortOption">
+        <option value="default">Sort By</option>
+        <option value="low-high">Price: Low to High</option>
+        <option value="high-low">Price: High to Low</option>
+        <option value="rating">Rating: High to Low</option>
+    </select>
+
+</section>
+
+<p id="productCount"></p>
+
+<section id="productContainer" class="products">
+</section>
+
+<footer>
+    <p>ApexPlanet Internship - Task 4</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
